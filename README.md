@@ -1,8 +1,60 @@
-# React + Vite
+# 📝 To-Do App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive To-Do application built using React and Vite. It allows users to add and manage daily tasks with a clean and minimal UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+
+* Add new tasks
+* Delete tasks
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* Vite
+* JavaScript
+* Tailwind CSS
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ │   ├── Input.jsx
+ │   └── Board.jsx
+ ├── App.jsx
+ └── main.jsx
+```
+
+---
+
+## ⚡ Getting Started
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/vinaynaik486/To-Do-App.git
+```
+
+### 2. Install dependencies
+
+```
+npm install
+```
+
+### 3. Run the development server
+
+```
+npm run dev
+```
+
+---
+
+## 📄 License
+
+This project is open source and available under the MIT License.
